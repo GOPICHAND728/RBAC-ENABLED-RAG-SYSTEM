@@ -1,0 +1,4 @@
+Salary structure includes base pay, bonus, and allowances.
+Employees may receive annual bonuses based on performance.
+Severance policy includes compensation equal to 3 months of salary.
+Financial reports are confidential and restricted.

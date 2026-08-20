@@ -1,0 +1,5 @@
+Employees are entitled to 20 days of leave per year.
+Sick leave can be taken up to 10 days annually.
+HR manages employee records and personal data.
+Leave policy applies to all full-time employees.
+Employee ID: 123 - Leave record belongs to specific employee.
